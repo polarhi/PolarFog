@@ -34,12 +34,9 @@ Given a clear intensity image, PolarFog can generate:
 
 The demos show the clear input, the generated foggy intensity, and the corresponding degree of linear polarization (DoLP).
 
-[Watch all three videos side by side](https://polarhi.github.io/PolarFog/demo.html)
-
-| Clear Input | Generated Foggy Intensity | Generated DoLP |
+| Clear Input | Generated Foggy Intensity | Generated DoLP (Turbo) |
 | :---: | :---: | :---: |
 | [Open MP4](https://github.com/polarhi/PolarFog/raw/main/assets/clear.mp4) | [Open MP4](https://github.com/polarhi/PolarFog/raw/main/assets/foggy_intensity.mp4) | [Open MP4](https://github.com/polarhi/PolarFog/raw/main/assets/dolp.mp4) |
-
 
 ---
 
