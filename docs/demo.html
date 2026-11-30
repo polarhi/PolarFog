@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PolarFog Video Demo</title>
+  <style>
+    body {
+      max-width: 72rem;
+      margin: 3rem auto;
+      padding: 0 1rem;
+      font-family: system-ui, sans-serif;
+    }
+    .demos {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+    figure { margin: 0; }
+    figcaption { margin-bottom: 0.5rem; font-weight: 600; }
+    video { display: block; width: 100%; }
+    @media (max-width: 40rem) {
+      .demos { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>PolarFog Video Demo</h1>
+    <div class="demos">
+      <figure>
+        <figcaption id="clear-label">Clear Input</figcaption>
+        <video aria-labelledby="clear-label" autoplay muted loop controls playsinline
+          src="demo-assets/clear.mp4"></video>
+      </figure>
+      <figure>
+        <figcaption id="foggy-label">Generated Foggy Intensity</figcaption>
+        <video aria-labelledby="foggy-label" autoplay muted loop controls playsinline
+          src="demo-assets/foggy_intensity.mp4"></video>
+      </figure>
+      <figure>
+        <figcaption id="dolp-label">Generated DoLP (Turbo)</figcaption>
+        <video aria-labelledby="dolp-label" autoplay muted loop controls playsinline
+          src="demo-assets/dolp.mp4"></video>
+      </figure>
+    </div>
+  </main>
+</body>
+</html>
